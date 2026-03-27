@@ -1,0 +1,101 @@
+:root {
+  --fundo-escuro: #10212b;
+  --fundo-claro: #16404f;
+  --cartao: #f7f9fb;
+  --titulo: #0e3142;
+  --texto: #334a58;
+  --destaque: #de5b35;
+  --destaque-hover: #b94726;
+  --borda: #c6d5dc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top left, #2d6272 0%, var(--fundo-escuro) 55%),
+    linear-gradient(145deg, #0f2833, var(--fundo-claro));
+}
+
+.container-checklist {
+  min-height: 100vh;
+  padding: 28px 16px;
+  display: grid;
+  place-items: center;
+}
+
+.card-formulario {
+  width: min(560px, 100%);
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+}
+
+.titulo {
+  margin: 0 0 10px;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  color: var(--titulo);
+}
+
+.descricao {
+  margin: 0 0 12px;
+  color: var(--texto);
+  line-height: 1.45;
+}
+
+form {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rotulo {
+  color: var(--titulo);
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.campo {
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 1rem;
+  color: #223844;
+}
+
+.campo:focus {
+  outline: 2px solid #84a9b7;
+  border-color: #84a9b7;
+}
+
+.botao-enviar {
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--destaque);
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.botao-enviar:hover {
+  background: var(--destaque-hover);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .card-formulario {
+    padding: 20px 16px;
+    border-radius: 16px;
+  }
+}
